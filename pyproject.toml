@@ -1,0 +1,16 @@
+[project]
+name = "meteo"
+version = "1.0.0"
+requires-python = ">=3.10"
+dependencies = ["flet==0.28.3", "certifi"]
+
+[tool.flet]
+org = "com.edmon"
+product = "Météo"
+company = "Edmon"
+
+[tool.flet.app]
+path = "src"
+
+[tool.flet.android.permission]
+"android.permission.INTERNET" = true
